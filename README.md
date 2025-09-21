@@ -1,0 +1,2 @@
+# EcoSafaai
+waste management project
